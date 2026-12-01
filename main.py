@@ -16,9 +16,6 @@ PROFISSOES_DATABASE = {
     "cientista_dados": {
         "nome": "Cientista de Dados",
         "categoria": "Tecnologia",
-        "salario": "R$ 8.000 - R$ 25.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 35% até 2030",
         "descricao": "Analisa grandes volumes de dados para extrair insights valiosos para empresas.",
         "habilidades": ["Python", "SQL", "Machine Learning", "Estatística", "Power BI"],
         "perfil": ["analitico", "tecnico"],
@@ -27,9 +24,6 @@ PROFISSOES_DATABASE = {
     "desenvolvedor_ia": {
         "nome": "Desenvolvedor de IA",
         "categoria": "Tecnologia", 
-        "salario": "R$ 10.000 - R$ 30.000",
-        "demanda": "Altíssima demanda",
-        "crescimento": "Crescimento de 60% até 2030",
         "descricao": "Desenvolve sistemas de inteligência artificial e machine learning.",
         "habilidades": ["Python", "TensorFlow", "PyTorch", "Deep Learning", "Neural Networks"],
         "perfil": ["tecnico", "inovador"],
@@ -38,9 +32,6 @@ PROFISSOES_DATABASE = {
     "engenheiro_cybersecurity": {
         "nome": "Engenheiro de Cibersegurança",
         "categoria": "Tecnologia",
-        "salario": "R$ 9.000 - R$ 28.000", 
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 45% até 2030",
         "descricao": "Protege sistemas e dados contra ameaças cibernéticas.",
         "habilidades": ["Ethical Hacking", "Firewall", "Criptografia", "Análise de Vulnerabilidades"],
         "perfil": ["analitico", "tecnico"],
@@ -49,9 +40,6 @@ PROFISSOES_DATABASE = {
     "arquiteto_cloud": {
         "nome": "Arquiteto de Cloud",
         "categoria": "Tecnologia",
-        "salario": "R$ 12.000 - R$ 35.000",
-        "demanda": "Alta demanda", 
-        "crescimento": "Crescimento de 40% até 2030",
         "descricao": "Projeta e implementa soluções em nuvem para empresas.",
         "habilidades": ["AWS", "Azure", "Google Cloud", "Kubernetes", "DevOps"],
         "perfil": ["tecnico", "estrategico"],
@@ -60,9 +48,6 @@ PROFISSOES_DATABASE = {
     "desenvolvedor_blockchain": {
         "nome": "Desenvolvedor Blockchain",
         "categoria": "Tecnologia",
-        "salario": "R$ 11.000 - R$ 32.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 50% até 2030", 
         "descricao": "Desenvolve aplicações descentralizadas e contratos inteligentes.",
         "habilidades": ["Solidity", "Web3", "Smart Contracts", "Ethereum", "Criptografia"],
         "perfil": ["tecnico", "inovador"],
@@ -73,9 +58,6 @@ PROFISSOES_DATABASE = {
     "designer_ux": {
         "nome": "Designer UX/UI",
         "categoria": "Criatividade",
-        "salario": "R$ 6.000 - R$ 18.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 30% até 2030",
         "descricao": "Cria experiências digitais intuitivas e interfaces atrativas.",
         "habilidades": ["Figma", "Adobe XD", "Prototipagem", "Design Thinking", "Usabilidade"],
         "perfil": ["criativo", "empatico"],
@@ -84,9 +66,6 @@ PROFISSOES_DATABASE = {
     "criador_conteudo": {
         "nome": "Criador de Conteúdo Digital",
         "categoria": "Criatividade",
-        "salario": "R$ 4.000 - R$ 20.000",
-        "demanda": "Altíssima demanda",
-        "crescimento": "Crescimento de 55% até 2030",
         "descricao": "Produz conteúdo para redes sociais, blogs e plataformas digitais.",
         "habilidades": ["Copywriting", "SEO", "Redes Sociais", "Edição de Vídeo", "Analytics"],
         "perfil": ["criativo", "comunicativo"],
@@ -95,9 +74,6 @@ PROFISSOES_DATABASE = {
     "motion_designer": {
         "nome": "Motion Designer",
         "categoria": "Criatividade",
-        "salario": "R$ 5.000 - R$ 16.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 35% até 2030",
         "descricao": "Cria animações e motion graphics para mídia digital.",
         "habilidades": ["After Effects", "Cinema 4D", "Animação", "Design Gráfico", "Storytelling"],
         "perfil": ["criativo", "tecnico"],
@@ -106,9 +82,6 @@ PROFISSOES_DATABASE = {
     "game_designer": {
         "nome": "Game Designer",
         "categoria": "Criatividade",
-        "salario": "R$ 6.000 - R$ 22.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 40% até 2030",
         "descricao": "Desenvolve conceitos, mecânicas e narrativas para jogos digitais.",
         "habilidades": ["Unity", "Unreal Engine", "Game Design", "Programação", "Arte Digital"],
         "perfil": ["criativo", "tecnico"],
@@ -119,9 +92,6 @@ PROFISSOES_DATABASE = {
     "analista_business": {
         "nome": "Analista de Business Intelligence",
         "categoria": "Negócios",
-        "salario": "R$ 6.000 - R$ 18.000",
-        "demanda": "Crescimento constante",
-        "crescimento": "Crescimento de 25% até 2030",
         "descricao": "Transforma dados em informações estratégicas para tomada de decisões.",
         "habilidades": ["Power BI", "Excel Avançado", "SQL", "Análise de Dados", "Tableau"],
         "perfil": ["analitico", "estrategico"],
@@ -130,9 +100,6 @@ PROFISSOES_DATABASE = {
     "especialista_esg": {
         "nome": "Especialista em ESG",
         "categoria": "Negócios",
-        "salario": "R$ 8.000 - R$ 25.000",
-        "demanda": "Altíssima demanda",
-        "crescimento": "Crescimento de 70% até 2030",
         "descricao": "Desenvolve estratégias de sustentabilidade e responsabilidade social corporativa.",
         "habilidades": ["Sustentabilidade", "Compliance", "Relatórios ESG", "Gestão Ambiental"],
         "perfil": ["estrategico", "sustentavel"],
@@ -141,9 +108,6 @@ PROFISSOES_DATABASE = {
     "growth_hacker": {
         "nome": "Growth Hacker",
         "categoria": "Negócios",
-        "salario": "R$ 7.000 - R$ 22.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 45% até 2030",
         "descricao": "Acelera o crescimento de empresas através de estratégias inovadoras.",
         "habilidades": ["Marketing Digital", "Analytics", "A/B Testing", "Growth Mindset", "Automação"],
         "perfil": ["estrategico", "inovador"],
@@ -152,9 +116,6 @@ PROFISSOES_DATABASE = {
     "product_manager": {
         "nome": "Product Manager",
         "categoria": "Negócios",
-        "salario": "R$ 10.000 - R$ 30.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 35% até 2030",
         "descricao": "Gerencia o desenvolvimento e estratégia de produtos digitais.",
         "habilidades": ["Product Management", "Agile", "Scrum", "Analytics", "UX Research"],
         "perfil": ["estrategico", "lideranca"],
@@ -165,9 +126,6 @@ PROFISSOES_DATABASE = {
     "bioinformata": {
         "nome": "Bioinformata",
         "categoria": "Ciências",
-        "salario": "R$ 8.000 - R$ 24.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 40% até 2030",
         "descricao": "Aplica computação e estatística para analisar dados biológicos.",
         "habilidades": ["Python", "R", "Biologia Molecular", "Estatística", "Genômica"],
         "perfil": ["analitico", "cientifico"],
@@ -176,9 +134,6 @@ PROFISSOES_DATABASE = {
     "terapeuta_digital": {
         "nome": "Terapeuta Digital",
         "categoria": "Saúde",
-        "salario": "R$ 5.000 - R$ 15.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 50% até 2030",
         "descricao": "Oferece terapia e suporte psicológico através de plataformas digitais.",
         "habilidades": ["Psicologia", "Terapia Online", "Tecnologia", "Comunicação", "Empatia"],
         "perfil": ["empatico", "social"],
@@ -187,9 +142,6 @@ PROFISSOES_DATABASE = {
     "especialista_telemedicina": {
         "nome": "Especialista em Telemedicina",
         "categoria": "Saúde",
-        "salario": "R$ 12.000 - R$ 35.000",
-        "demanda": "Altíssima demanda",
-        "crescimento": "Crescimento de 60% até 2030",
         "descricao": "Fornece cuidados médicos remotos através de tecnologias digitais.",
         "habilidades": ["Medicina", "Tecnologia Médica", "Diagnóstico Remoto", "Comunicação"],
         "perfil": ["cientifico", "empatico"],
@@ -200,9 +152,6 @@ PROFISSOES_DATABASE = {
     "engenheiro_energia_renovavel": {
         "nome": "Engenheiro de Energia Renovável",
         "categoria": "Sustentabilidade",
-        "salario": "R$ 9.000 - R$ 26.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 50% até 2030",
         "descricao": "Desenvolve projetos de energia solar, eólica e outras fontes renováveis.",
         "habilidades": ["Energia Solar", "Energia Eólica", "Sustentabilidade", "Engenharia", "Projetos"],
         "perfil": ["tecnico", "sustentavel"],
@@ -211,9 +160,6 @@ PROFISSOES_DATABASE = {
     "consultor_carbono": {
         "nome": "Consultor de Créditos de Carbono",
         "categoria": "Sustentabilidade",
-        "salario": "R$ 8.000 - R$ 22.000",
-        "demanda": "Crescente rapidamente",
-        "crescimento": "Crescimento de 65% até 2030",
         "descricao": "Ajuda empresas a reduzir emissões e comercializar créditos de carbono.",
         "habilidades": ["Sustentabilidade", "Mercado de Carbono", "Auditoria Ambiental", "Regulamentação"],
         "perfil": ["estrategico", "sustentavel"],
@@ -224,9 +170,6 @@ PROFISSOES_DATABASE = {
     "designer_instrucional": {
         "nome": "Designer Instrucional",
         "categoria": "Educação",
-        "salario": "R$ 5.000 - R$ 14.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 40% até 2030",
         "descricao": "Desenvolve experiências de aprendizagem online e materiais educacionais.",
         "habilidades": ["Pedagogia", "EAD", "Tecnologia Educacional", "Design", "Psicologia da Aprendizagem"],
         "perfil": ["educativo", "criativo"],
@@ -235,9 +178,6 @@ PROFISSOES_DATABASE = {
     "especialista_diversidade": {
         "nome": "Especialista em Diversidade e Inclusão",
         "categoria": "Impacto Social",
-        "salario": "R$ 7.000 - R$ 20.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 55% até 2030",
         "descricao": "Desenvolve políticas e programas de diversidade e inclusão nas organizações.",
         "habilidades": ["Diversidade", "Inclusão", "RH", "Psicologia Organizacional", "Comunicação"],
         "perfil": ["social", "empatico"],
@@ -248,9 +188,6 @@ PROFISSOES_DATABASE = {
     "trader_crypto": {
         "nome": "Trader de Criptomoedas",
         "categoria": "Finanças Digitais",
-        "salario": "R$ 6.000 - R$ 50.000",
-        "demanda": "Volátil mas crescente",
-        "crescimento": "Crescimento de 35% até 2030",
         "descricao": "Negocia criptomoedas e ativos digitais nos mercados financeiros.",
         "habilidades": ["Trading", "Análise Técnica", "Blockchain", "Gestão de Risco", "Mercado Financeiro"],
         "perfil": ["analitico", "estrategico"],
@@ -259,9 +196,6 @@ PROFISSOES_DATABASE = {
     "especialista_nft": {
         "nome": "Especialista em NFTs e Metaverso",
         "categoria": "Economia Digital",
-        "salario": "R$ 8.000 - R$ 25.000",
-        "demanda": "Emergente",
-        "crescimento": "Crescimento de 80% até 2030",
         "descricao": "Desenvolve estratégias e projetos no metaverso e economia de NFTs.",
         "habilidades": ["NFTs", "Metaverso", "Blockchain", "Arte Digital", "Marketing Digital"],
         "perfil": ["inovador", "criativo"],
@@ -272,9 +206,6 @@ PROFISSOES_DATABASE = {
     "engenheiro_robotica": {
         "nome": "Engenheiro de Robótica",
         "categoria": "Automação",
-        "salario": "R$ 10.000 - R$ 28.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 45% até 2030",
         "descricao": "Desenvolve robôs e sistemas automatizados para indústrias.",
         "habilidades": ["Robótica", "Automação", "Programação", "Mecatrônica", "IA"],
         "perfil": ["tecnico", "inovador"],
@@ -283,9 +214,6 @@ PROFISSOES_DATABASE = {
     "especialista_rpa": {
         "nome": "Especialista em RPA",
         "categoria": "Automação",
-        "salario": "R$ 8.000 - R$ 22.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 40% até 2030",
         "descricao": "Automatiza processos empresariais usando robôs de software.",
         "habilidades": ["RPA", "UiPath", "Blue Prism", "Automação", "Análise de Processos"],
         "perfil": ["analitico", "tecnico"],
@@ -296,9 +224,6 @@ PROFISSOES_DATABASE = {
     "analista_dados_saude": {
         "nome": "Analista de Dados em Saúde",
         "categoria": "Saúde",
-        "salario": "R$ 7.000 - R$ 20.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 45% até 2030",
         "descricao": "Analisa grandes volumes de dados médicos para melhorar tratamentos e prevenir doenças.",
         "habilidades": ["Análise de Dados", "SQL", "Python", "Saúde Pública", "Estatística"],
         "perfil": ["analitico", "cientifico"],
@@ -307,9 +232,6 @@ PROFISSOES_DATABASE = {
     "engenheiro_biomedico": {
         "nome": "Engenheiro Biomédico",
         "categoria": "Saúde",
-        "salario": "R$ 8.000 - R$ 24.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 38% até 2030",
         "descricao": "Desenvolve equipamentos médicos, próteses e tecnologias assistivas.",
         "habilidades": ["Engenharia", "Eletrônica", "Biomedicina", "Inovação", "Tecnologia Médica"],
         "perfil": ["tecnico", "cientifico"],
@@ -318,9 +240,6 @@ PROFISSOES_DATABASE = {
     "especialista_longevidade": {
         "nome": "Especialista em Longevidade",
         "categoria": "Saúde",
-        "salario": "R$ 6.000 - R$ 18.000",
-        "demanda": "Emergente",
-        "crescimento": "Crescimento de 55% até 2030",
         "descricao": "Foca em estratégias para prolongar a vida saudável e o bem-estar na terceira idade.",
         "habilidades": ["Gerontologia", "Nutrição", "Medicina Preventiva", "Bem-Estar", "Pesquisa"],
         "perfil": ["cientifico", "empatico"],
@@ -329,9 +248,6 @@ PROFISSOES_DATABASE = {
     "consultor_genetico": {
         "nome": "Consultor Genético",
         "categoria": "Saúde",
-        "salario": "R$ 9.000 - R$ 26.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 42% até 2030",
         "descricao": "Interpreta testes genéticos e orienta pacientes sobre riscos e prevenção de doenças hereditárias.",
         "habilidades": ["Genética", "Biologia Molecular", "Aconselhamento", "Medicina", "Comunicação"],
         "perfil": ["cientifico", "empatico"],
@@ -342,9 +258,6 @@ PROFISSOES_DATABASE = {
     "produtor_podcast": {
         "nome": "Produtor de Podcast",
         "categoria": "Criatividade",
-        "salario": "R$ 4.000 - R$ 16.000",
-        "demanda": "Alta demanda",
-        "crescimento": "Crescimento de 50% até 2030",
         "descricao": "Cria e produz conteúdo em áudio para plataformas de streaming.",
         "habilidades": ["Edição de Áudio", "Roteiro", "Comunicação", "Marketing", "Storytelling"],
         "perfil": ["criativo", "comunicativo"],
@@ -353,9 +266,6 @@ PROFISSOES_DATABASE = {
     "sound_designer": {
         "nome": "Sound Designer",
         "categoria": "Criatividade",
-        "salario": "R$ 5.000 - R$ 18.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 35% até 2030",
         "descricao": "Desenvolve design de som para games, aplicativos e produções audiovisuais.",
         "habilidades": ["Sound Design", "Edição de Áudio", "Música", "Games", "Criatividade"],
         "perfil": ["criativo", "tecnico"],
@@ -364,9 +274,6 @@ PROFISSOES_DATABASE = {
     "designer_avatar": {
         "nome": "Designer de Avatar e Moda Virtual",
         "categoria": "Criatividade",
-        "salario": "R$ 5.000 - R$ 20.000",
-        "demanda": "Emergente",
-        "crescimento": "Crescimento de 70% até 2030",
         "descricao": "Projeta avatares e roupas digitais para uso em metaversos e jogos.",
         "habilidades": ["Design 3D", "Moda", "Metaverso", "Blender", "Arte Digital"],
         "perfil": ["criativo", "inovador"],
@@ -377,9 +284,6 @@ PROFISSOES_DATABASE = {
     "especialista_aprendizado_personalizado": {
         "nome": "Especialista em Aprendizado Personalizado",
         "categoria": "Educação",
-        "salario": "R$ 6.000 - R$ 16.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 45% até 2030",
         "descricao": "Desenvolve trilhas de ensino adaptadas ao ritmo e estilo de cada aluno.",
         "habilidades": ["Pedagogia", "IA em Educação", "Tecnologia Educacional", "Psicologia", "Análise de Dados"],
         "perfil": ["educativo", "analitico"],
@@ -388,9 +292,6 @@ PROFISSOES_DATABASE = {
     "instrutor_vr_educacao": {
         "nome": "Instrutor de Realidade Virtual para Educação",
         "categoria": "Educação",
-        "salario": "R$ 7.000 - R$ 20.000",
-        "demanda": "Emergente",
-        "crescimento": "Crescimento de 60% até 2030",
         "descricao": "Cria experiências imersivas de aprendizado usando VR e AR.",
         "habilidades": ["Realidade Virtual", "Pedagogia", "Unity", "Design de Experiência", "Tecnologia"],
         "perfil": ["educativo", "tecnico"],
@@ -399,9 +300,6 @@ PROFISSOES_DATABASE = {
     "professor_etica_digital": {
         "nome": "Professor de Ética Digital",
         "categoria": "Educação",
-        "salario": "R$ 5.000 - R$ 14.000",
-        "demanda": "Crescente",
-        "crescimento": "Crescimento de 40% até 2030",
         "descricao": "Ensina sobre uso responsável de tecnologia e cidadania digital.",
         "habilidades": ["Pedagogia", "Ética", "Tecnologia", "Comunicação", "Segurança Digital"],
         "perfil": ["educativo", "social"],
